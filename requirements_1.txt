@@ -1,0 +1,6 @@
+streamlit
+groq
+duckdb>=1.4.1
+pandas
+openpyxl
+agno>=2.2.10
